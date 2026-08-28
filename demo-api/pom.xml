@@ -14,9 +14,10 @@
   <version>0.0.1-SNAPSHOT</version>
   <name>demo-api</name>
 
- <properties>
-  <java.version>25</java.version> <lombok.version>1.18.34</lombok.version>
-</properties>
+  <properties>
+    <java.version>25</java.version>
+    <lombok.version>1.18.34</lombok.version>
+  </properties>
 
   <dependencies>
     <dependency>
@@ -65,18 +66,18 @@
           </excludes>
         </configuration>
       </plugin>
-			<plugin>
-				<groupId>org.apache.maven.plugins</groupId>
-				<artifactId>maven-resources-plugin</artifactId>
-				<version>3.3.1</version>
-				<configuration>
-					<useDefaultDelimiters>true</useDefaultDelimiters>
-					<delimiters>
-							<delimiter>${*}</delimiter>
-					</delimiters>
-					<overwrite>true</overwrite>
-			</configuration>
-			</plugin>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-resources-plugin</artifactId>
+        <version>3.3.1</version>
+        <configuration>
+          <useDefaultDelimiters>true</useDefaultDelimiters>
+          <delimiters>
+            <delimiter>${*}</delimiter>
+          </delimiters>
+          <overwrite>true</overwrite>
+        </configuration>
+      </plugin>
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-compiler-plugin</artifactId>
